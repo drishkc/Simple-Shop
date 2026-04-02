@@ -1,0 +1,178 @@
+body{
+    background-color: rgb(240, 238, 238);
+}
+main {
+    display: flex;
+    margin: 8px;
+    gap: 12px;
+}
+
+/* <----------------------------- sections -----------------------------> */
+
+.mainSection {
+    width: 78%;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 12px;
+}
+.checkOutSection {
+    width: 20%;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* <----------------------------- shop area -----------------------------> */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.items {
+    display: flex;
+    flex-direction: column;
+    width: 12.6rem;
+    padding: 10px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    box-shadow: 
+        0 4px 10px rgba(0,0,0,0.08),
+        0 10px 25px rgba(0,0,0,0.12);
+
+    transition: all 0.35s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+.items:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 
+        0 8px 20px rgba(0,0,0,0.12),
+        0 20px 40px rgba(0,0,0,0.18);
+}
+.itemImgHolder {
+    width: 100%;
+    height: 110px;
+    border-radius: 12px;
+    overflow: hidden;
+
+    background: linear-gradient(135deg, #dcdcdc, #f5f5f5);
+
+    transition: transform 0.4s ease;
+}
+.items:hover .itemImgHolder {
+    transform: scale(1.05);
+}
+.itemInfoHolder {
+    width: 100%;
+    margin-top: 10px;
+}
+.itemInfoHolder p {
+    font-size: 13.5px;
+    opacity: 0.7;
+    line-height: 1.4;
+}
+.itemInfoHolder h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.itemBtnsHolder {
+    margin-top: auto;
+    display: flex;
+    gap: 6px;
+}
+/* <---- button ----> */
+.btnMain {
+    flex: 1;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+
+    transition: all 0.25s ease;
+}
+.btnMain:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+.btnMain:active {
+    transform: scale(0.96);
+}
+
+/* <----------------------------- checkOut area -----------------------------> */
+
+.checkOutSection h1{
+    border-bottom: 1px dashed black;
+}
+
+/* <---- table ----> */
+.tableWrapper {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+.myTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+.myTable th {
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+
+    border-bottom: 1.5px solid #e5e7eb;
+    border-right: 1px solid #f0f0f0;
+}
+.myTable td {
+    padding: 14px;
+
+    border-bottom: 1px solid #f3f4f6;
+    border-right: 1px solid #f0f0f0;
+}
+.myTable th:last-child,
+.myTable td:last-child {
+    border-right: none;
+}
+.myTable tr:last-child td {
+    border-bottom: none;
+}
+.checkoutBtn{
+    width: 100%;
+    height: 46px;
+}
+.termAndCondition{
+    display: flex;
+    font-size: 14px;
+}
+@media only screen and (max-width: 578px) {
+    main{
+        flex-direction: column;
+    }
+    .mainSection{
+        width: 90%;
+    }
+    .checkOutSection{
+        width: 90%;
+    }
+}
+@media only screen and (min-width:504px) and (max-width: 940px) {
+    .mainSection{
+        width: 70%;
+    }
+    .checkOutSection{
+        width: 30%;
+    }
+}
+.disabled{
+    cursor: not-allowed;
+    opacity: 0.5;
+    pointer-events: none;
+
+}
